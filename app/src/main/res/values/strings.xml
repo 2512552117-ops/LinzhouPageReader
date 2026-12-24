@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">林州页面文字采集器</string>
+    <string name="service_description">读取当前屏幕中应用通过无障碍接口公开的文字，并保存在本机。</string>
+</resources>
