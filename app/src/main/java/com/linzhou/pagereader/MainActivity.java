@@ -8,7 +8,7 @@ import android.view.View;
 import android.widget.*;
 import java.io.File;
 import android.net.Uri;
-import androidx.core.content.FileProvider;
+
 
 public class MainActivity extends Activity {
     TextView status;
